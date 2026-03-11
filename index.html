@@ -1,0 +1,37 @@
+<!DOCTYPE html><html>
+<head>
+<title>Our Love Story ❤️</title><style>
+body{
+background:#ffd6e0;
+font-family:Arial;
+text-align:center;
+}
+
+.heart{
+font-size:100px;
+cursor:pointer;
+animation:pulse 1s infinite;
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.2);}
+100%{transform:scale(1);}
+}
+
+#content{
+display:none;
+margin-top:30px;
+}
+
+img{
+width:250px;
+border-radius:15px;
+margin:10px;
+}
+</style></head><body><h1>Click to open my heart ❤️</h1><div class="heart" onclick="openHeart()">💖</div><div id="content"><h2>You are my favorite person</h2><p>This website is made only for you ❤️</p></div><script>
+function openHeart(){
+document.getElementById("content").style.display="block";
+}
+</script></body>
+</html>
